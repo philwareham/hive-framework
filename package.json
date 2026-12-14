@@ -30,7 +30,7 @@
     "grunt": "1.6.3",
     "grunt-cli": "1.5.0",
     "grunt-sass": "4.1.0",
-    "grunt-stylelint": "0.21.0",
+    "grunt-stylelint": "0.22.0",
     "postcss": "8.5.34",
     "sass": "1.108.2",
     "stylelint": "18.2.0",
